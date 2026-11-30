@@ -20,7 +20,7 @@ body {
     box-sizing: border-box;
     z-index: 100;
     overflow: hidden;
-    animation: disappear forwards;
+    animation: disappear 1s forwards;
     animation-delay: 3.7s;
 }
 
@@ -163,9 +163,8 @@ body {
     position: absolute;
     top: -120px;
     right: 20px;
-    animation-name: getbigger;
-    animation-duration: 3s;
-    animation-fill-mode: forwards;
+    animation-name: getbigger 3s forwards;
+    animation-delay: 4.7s;
 }
 
 /* Main heading */
