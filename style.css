@@ -20,6 +20,17 @@ body {
     box-sizing: border-box;
     z-index: 100;
     overflow: hidden;
+    animation: disappear forwards;
+    animation-delay: 3.7s;
+}
+
+@keyframes disappear{
+    0%{
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
 }
 
 #zoom{
