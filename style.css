@@ -23,8 +23,16 @@ body {
         background-color: #292B27;
     }
 
+    25% {
+        background-color: #657D6B;
+    }
+
     50% {
         background-color: #8B9A76;
+    }
+
+    75% {
+        background-color: #C5CBB5;
     }
 
     100% {
